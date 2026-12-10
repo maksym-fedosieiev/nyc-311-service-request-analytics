@@ -1,0 +1,25 @@
+complaint_type,month,prior_observed_closes,current_observed_closes,baseline_months,baseline_p90_pct,prior_peak_hour_pct,current_peak_hour_pct,current_peak_hour_count,current_intake_dates_in_peak,current_largest_exact_group,state
+Illegal Dumping,1,197,143,12,13.008130,10.659898,6.293706,9,5,2,valid_no_escalation
+Illegal Dumping,2,156,138,12,13.008130,19.871795,6.521739,9,3,2,valid_no_escalation
+Illegal Dumping,3,166,159,12,13.008130,6.024096,11.320755,18,6,2,valid_no_escalation
+Illegal Dumping,4,161,136,12,13.008130,9.316770,8.088235,11,5,2,valid_no_escalation
+Illegal Dumping,5,136,109,12,13.008130,5.882353,14.678899,16,7,1,valid_no_escalation
+Illegal Dumping,6,184,123,12,13.008130,11.956522,13.008130,16,9,2,valid_no_escalation
+Illegal Dumping,7,151,176,12,13.008130,5.960265,7.386364,13,4,2,valid_no_escalation
+Illegal Dumping,8,190,140,12,13.008130,5.263158,9.285714,13,5,2,valid_no_escalation
+Illegal Dumping,9,136,183,12,13.008130,8.088235,6.557377,12,4,2,valid_no_escalation
+Illegal Dumping,10,146,123,12,13.008130,6.849315,9.756098,12,4,2,valid_no_escalation
+Illegal Dumping,11,165,135,12,13.008130,8.484848,11.111111,15,2,2,valid_no_escalation
+Illegal Dumping,12,123,137,12,13.008130,13.008130,15.328467,21,8,2,valid_no_escalation
+Missed Collection,1,607,266,12,14.741036,7.742998,9.022556,24,6,2,valid_no_escalation
+Missed Collection,2,417,173,12,14.741036,7.434053,6.936416,12,7,2,valid_no_escalation
+Missed Collection,3,477,315,12,14.741036,6.708595,11.746032,37,7,2,valid_no_escalation
+Missed Collection,4,467,274,12,14.741036,6.209850,6.204380,17,6,2,valid_no_escalation
+Missed Collection,5,793,301,12,14.741036,15.510719,9.966777,30,5,2,valid_no_escalation
+Missed Collection,6,612,260,12,14.741036,10.294118,7.692308,20,4,2,valid_no_escalation
+Missed Collection,7,566,348,12,14.741036,7.773852,11.206897,39,7,2,valid_no_escalation
+Missed Collection,8,560,380,12,14.741036,6.250000,7.105263,27,5,1,valid_no_escalation
+Missed Collection,9,538,215,12,14.741036,6.877323,10.697674,23,5,1,valid_no_escalation
+Missed Collection,10,418,376,12,14.741036,6.459330,8.776596,33,7,2,valid_no_escalation
+Missed Collection,11,788,356,12,14.741036,6.218274,8.988764,32,9,1,valid_no_escalation
+Missed Collection,12,502,566,12,14.741036,14.741036,8.303887,47,7,2,valid_no_escalation

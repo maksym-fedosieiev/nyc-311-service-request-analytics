@@ -1,0 +1,43 @@
+{
+  "data_revision": "p01-monthly-2023-24-v1",
+  "evidence_sha256": {
+    "annual_summary.csv": "1b36eba987562fdd30bb53a3999fda810d7d408bd020267b14ac0f0bbc312ead",
+    "decision.json": "176c577ae2441df819511dc80a5f696ed2716022c9a867ebb9b3c0a16294b0fd",
+    "intake_months.csv": "dee8cc2a60379efaaf69f9031dc6b82b45e5cdc894028045607b6c87b7181d13",
+    "window_pairs.csv": "567c11f0eb590487349553d5e636364ebc66fc8f925c6141115fde2504310b0c"
+  },
+  "figure_inputs": {
+    "closure-performance": [
+      "annual_summary.csv"
+    ],
+    "early-closure-delays": [
+      "annual_summary.csv",
+      "window_pairs.csv"
+    ],
+    "overview": [
+      "annual_summary.csv",
+      "decision.json",
+      "intake_months.csv",
+      "window_pairs.csv"
+    ],
+    "request-intake": [
+      "annual_summary.csv",
+      "intake_months.csv"
+    ]
+  },
+  "figure_sha256": {
+    "closure-performance.png": "db4e0caa2ad569fd3d18bf240ca17f43d1794c42bde152731c2e4fb7801e662f",
+    "closure-performance.svg": "f2a805eb285d65bc37d24165179b7e40f276b604265ed67e43a7fcc476bd7e92",
+    "early-closure-delays.png": "6baafdfa864c74937b3ce23ce0515d0c0fe3df84d9dfd18ca58d7d2822b7eada",
+    "early-closure-delays.svg": "b7534b4951d67f92523185ee8c04579182210f428d44db99ab3a70801f54837d",
+    "overview.png": "ef0a790bd31fe22ad14ec17d3ea276156b9f45f3f8998f6ecc3a11d345e84e5d",
+    "request-intake.png": "93b411cf70e80b94c453df546f984b56a41d2ab797823e3083e6bf0267fa0bec",
+    "request-intake.svg": "b863148c364cce76280e8ff336bdfa987c9f33d7e3a9cb56323fee49325c7a6e"
+  },
+  "font_sha256": {
+    "SourceSans3-Regular.ttf": "4644c81b86ec9caaa76b634889968ed3c4f4f52f054855933acc7c2b21e53b0f",
+    "SourceSans3-Semibold.ttf": "a3f4f8dcf343a8f24dc61951de93f3ba1558b15cd250ba24af8a40e957081b7d",
+    "SourceSerif4-Regular.ttf": "e5a4ee6a3d87bb9024796be390c6771e2a0eb1883dae25effaf57ca01668e24b"
+  },
+  "source_manifest_sha256": "c3b1cde9831ab8153a08301de4844cc45c042d71edf2de87048e0657ee313c6b"
+}

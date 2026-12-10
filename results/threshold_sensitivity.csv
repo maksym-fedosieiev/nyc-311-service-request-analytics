@@ -1,0 +1,97 @@
+complaint_type,decline_pp,minimum_known,recurrent_months_required,classification,supported_months,supported_month_count,eligible_month_count
+Illegal Dumping,2,30,2,valid_no_escalation,,0,12
+Illegal Dumping,2,30,3,valid_no_escalation,,0,12
+Illegal Dumping,2,30,4,valid_no_escalation,,0,12
+Illegal Dumping,2,50,2,valid_no_escalation,,0,12
+Illegal Dumping,2,50,3,valid_no_escalation,,0,12
+Illegal Dumping,2,50,4,valid_no_escalation,,0,12
+Illegal Dumping,2,75,2,valid_no_escalation,,0,12
+Illegal Dumping,2,75,3,valid_no_escalation,,0,12
+Illegal Dumping,2,75,4,valid_no_escalation,,0,12
+Illegal Dumping,2,1000,2,insufficient_eligible_observations,,0,0
+Illegal Dumping,2,1000,3,insufficient_eligible_observations,,0,0
+Illegal Dumping,2,1000,4,insufficient_eligible_observations,,0,0
+Illegal Dumping,3,30,2,valid_no_escalation,,0,12
+Illegal Dumping,3,30,3,valid_no_escalation,,0,12
+Illegal Dumping,3,30,4,valid_no_escalation,,0,12
+Illegal Dumping,3,50,2,valid_no_escalation,,0,12
+Illegal Dumping,3,50,3,valid_no_escalation,,0,12
+Illegal Dumping,3,50,4,valid_no_escalation,,0,12
+Illegal Dumping,3,75,2,valid_no_escalation,,0,12
+Illegal Dumping,3,75,3,valid_no_escalation,,0,12
+Illegal Dumping,3,75,4,valid_no_escalation,,0,12
+Illegal Dumping,3,1000,2,insufficient_eligible_observations,,0,0
+Illegal Dumping,3,1000,3,insufficient_eligible_observations,,0,0
+Illegal Dumping,3,1000,4,insufficient_eligible_observations,,0,0
+Illegal Dumping,5,30,2,valid_no_escalation,,0,12
+Illegal Dumping,5,30,3,valid_no_escalation,,0,12
+Illegal Dumping,5,30,4,valid_no_escalation,,0,12
+Illegal Dumping,5,50,2,valid_no_escalation,,0,12
+Illegal Dumping,5,50,3,valid_no_escalation,,0,12
+Illegal Dumping,5,50,4,valid_no_escalation,,0,12
+Illegal Dumping,5,75,2,valid_no_escalation,,0,12
+Illegal Dumping,5,75,3,valid_no_escalation,,0,12
+Illegal Dumping,5,75,4,valid_no_escalation,,0,12
+Illegal Dumping,5,1000,2,insufficient_eligible_observations,,0,0
+Illegal Dumping,5,1000,3,insufficient_eligible_observations,,0,0
+Illegal Dumping,5,1000,4,insufficient_eligible_observations,,0,0
+Illegal Dumping,8,30,2,valid_no_escalation,,0,12
+Illegal Dumping,8,30,3,valid_no_escalation,,0,12
+Illegal Dumping,8,30,4,valid_no_escalation,,0,12
+Illegal Dumping,8,50,2,valid_no_escalation,,0,12
+Illegal Dumping,8,50,3,valid_no_escalation,,0,12
+Illegal Dumping,8,50,4,valid_no_escalation,,0,12
+Illegal Dumping,8,75,2,valid_no_escalation,,0,12
+Illegal Dumping,8,75,3,valid_no_escalation,,0,12
+Illegal Dumping,8,75,4,valid_no_escalation,,0,12
+Illegal Dumping,8,1000,2,insufficient_eligible_observations,,0,0
+Illegal Dumping,8,1000,3,insufficient_eligible_observations,,0,0
+Illegal Dumping,8,1000,4,insufficient_eligible_observations,,0,0
+Missed Collection,2,30,2,priority_admin_process_review,1 2 11,3,12
+Missed Collection,2,30,3,priority_admin_process_review,1 2 11,3,12
+Missed Collection,2,30,4,potential_short_lived_deviation,1 2 11,3,12
+Missed Collection,2,50,2,priority_admin_process_review,1 2 11,3,12
+Missed Collection,2,50,3,priority_admin_process_review,1 2 11,3,12
+Missed Collection,2,50,4,potential_short_lived_deviation,1 2 11,3,12
+Missed Collection,2,75,2,priority_admin_process_review,1 2 11,3,12
+Missed Collection,2,75,3,priority_admin_process_review,1 2 11,3,12
+Missed Collection,2,75,4,potential_short_lived_deviation,1 2 11,3,12
+Missed Collection,2,1000,2,insufficient_eligible_observations,,0,0
+Missed Collection,2,1000,3,insufficient_eligible_observations,,0,0
+Missed Collection,2,1000,4,insufficient_eligible_observations,,0,0
+Missed Collection,3,30,2,valid_no_escalation,,0,12
+Missed Collection,3,30,3,valid_no_escalation,,0,12
+Missed Collection,3,30,4,valid_no_escalation,,0,12
+Missed Collection,3,50,2,valid_no_escalation,,0,12
+Missed Collection,3,50,3,valid_no_escalation,,0,12
+Missed Collection,3,50,4,valid_no_escalation,,0,12
+Missed Collection,3,75,2,valid_no_escalation,,0,12
+Missed Collection,3,75,3,valid_no_escalation,,0,12
+Missed Collection,3,75,4,valid_no_escalation,,0,12
+Missed Collection,3,1000,2,insufficient_eligible_observations,,0,0
+Missed Collection,3,1000,3,insufficient_eligible_observations,,0,0
+Missed Collection,3,1000,4,insufficient_eligible_observations,,0,0
+Missed Collection,5,30,2,valid_no_escalation,,0,12
+Missed Collection,5,30,3,valid_no_escalation,,0,12
+Missed Collection,5,30,4,valid_no_escalation,,0,12
+Missed Collection,5,50,2,valid_no_escalation,,0,12
+Missed Collection,5,50,3,valid_no_escalation,,0,12
+Missed Collection,5,50,4,valid_no_escalation,,0,12
+Missed Collection,5,75,2,valid_no_escalation,,0,12
+Missed Collection,5,75,3,valid_no_escalation,,0,12
+Missed Collection,5,75,4,valid_no_escalation,,0,12
+Missed Collection,5,1000,2,insufficient_eligible_observations,,0,0
+Missed Collection,5,1000,3,insufficient_eligible_observations,,0,0
+Missed Collection,5,1000,4,insufficient_eligible_observations,,0,0
+Missed Collection,8,30,2,valid_no_escalation,,0,12
+Missed Collection,8,30,3,valid_no_escalation,,0,12
+Missed Collection,8,30,4,valid_no_escalation,,0,12
+Missed Collection,8,50,2,valid_no_escalation,,0,12
+Missed Collection,8,50,3,valid_no_escalation,,0,12
+Missed Collection,8,50,4,valid_no_escalation,,0,12
+Missed Collection,8,75,2,valid_no_escalation,,0,12
+Missed Collection,8,75,3,valid_no_escalation,,0,12
+Missed Collection,8,75,4,valid_no_escalation,,0,12
+Missed Collection,8,1000,2,insufficient_eligible_observations,,0,0
+Missed Collection,8,1000,3,insufficient_eligible_observations,,0,0
+Missed Collection,8,1000,4,insufficient_eligible_observations,,0,0

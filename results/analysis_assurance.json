@@ -1,0 +1,38 @@
+{
+  "analysis_version": "p01-monthly-2023-24-v1",
+  "checked_output_sha256": {
+    "clock_concentration.csv": "689df23ecefe3db8938bfcdb91ef9ebb07e34a16b733dfc27621a8d33377c9c8",
+    "closure_distribution.csv": "321ca282de7e6449ae380a2dcfdb40fe708235dc0f6e1dec011b5b1c753afd5f",
+    "cohort_reconciliation.csv": "075a0a8f0778ce9361e4e83be83c4ece23d0ae8eab45c66569ad8535950e1a0b",
+    "cohort_windows.csv": "83d4cb7dad3f9d97b1f4873a11a67ca182ea7857dd9ec67e33b6c15c39dd4e5c",
+    "hour_of_day.csv": "14719ca5b5bc71b83de1c1f6f581ba801a9b6d4bac88137adf7974d8f6ab8e84",
+    "intake_months.csv": "dee8cc2a60379efaaf69f9031dc6b82b45e5cdc894028045607b6c87b7181d13",
+    "publisher_reconciliation.csv": "667938fb86e27e73d759d85441f5d98c8461a794889820439d255dcf5c09815a",
+    "quality_months.csv": "41c54600c95acf99d10dda3eb3852a9ab7f2e29e5ace325c4562ad895ea98f56",
+    "weekday_exposure.csv": "60a72e3142f7ae7e005597ebd9973a57f5ee33a9a028b60db08b2c419a63008f"
+  },
+  "cohort_cells": 144,
+  "cohort_exact_count_checks": 1152,
+  "cohort_exact_rate_checks": 432,
+  "cohort_scope_sha256": "dd693b81f4d6175ce057b9d8669b383e4b7be3db89b658bbf11af2a36e4e6d29",
+  "duplicate_or_out_of_scope_intake": 0,
+  "exploratory_check_count": 624,
+  "exploratory_checks": {
+    "calendar_distribution": 48,
+    "clock_hours": 48,
+    "clock_window_population": 48,
+    "distribution_mass": 48,
+    "exact_clock_groups": 48,
+    "intake_by_day": 48,
+    "weekday_exposure": 336
+  },
+  "independence": "SQLite and Python use distinct parsing and calendar calculations on the same source rows.",
+  "known_snapshot_coverage_date": "2026-12-09",
+  "latest_required_date": "2025-03-31",
+  "publisher_group_controls": 48,
+  "source_manifest_sha256": "c3b1cde9831ab8153a08301de4844cc45c042d71edf2de87048e0657ee313c6b",
+  "source_records": 14293,
+  "sqlite": "3.53.1",
+  "state": "PASS",
+  "verified_source_files": 7
+}

@@ -1,0 +1,25 @@
+complaint_type,month,classification,action,known_late_change,series_classification
+Illegal Dumping,1,valid_no_escalation,continue_monitoring,-2,valid_no_escalation
+Illegal Dumping,2,valid_no_escalation,continue_monitoring,-1,valid_no_escalation
+Illegal Dumping,3,valid_no_escalation,continue_monitoring,0,valid_no_escalation
+Illegal Dumping,4,valid_no_escalation,continue_monitoring,-1,valid_no_escalation
+Illegal Dumping,5,valid_no_escalation,continue_monitoring,1,valid_no_escalation
+Illegal Dumping,6,valid_no_escalation,continue_monitoring,2,valid_no_escalation
+Illegal Dumping,7,valid_no_escalation,continue_monitoring,-1,valid_no_escalation
+Illegal Dumping,8,valid_no_escalation,continue_monitoring,-6,valid_no_escalation
+Illegal Dumping,9,valid_no_escalation,continue_monitoring,-6,valid_no_escalation
+Illegal Dumping,10,valid_no_escalation,continue_monitoring,-5,valid_no_escalation
+Illegal Dumping,11,valid_no_escalation,continue_monitoring,2,valid_no_escalation
+Illegal Dumping,12,valid_no_escalation,continue_monitoring,-2,valid_no_escalation
+Missed Collection,1,valid_no_escalation,continue_monitoring,6,valid_no_escalation
+Missed Collection,2,valid_no_escalation,continue_monitoring,4,valid_no_escalation
+Missed Collection,3,valid_no_escalation,continue_monitoring,0,valid_no_escalation
+Missed Collection,4,valid_no_escalation,continue_monitoring,0,valid_no_escalation
+Missed Collection,5,valid_no_escalation,continue_monitoring,0,valid_no_escalation
+Missed Collection,6,valid_no_escalation,continue_monitoring,-1,valid_no_escalation
+Missed Collection,7,valid_no_escalation,continue_monitoring,1,valid_no_escalation
+Missed Collection,8,valid_no_escalation,continue_monitoring,0,valid_no_escalation
+Missed Collection,9,valid_no_escalation,continue_monitoring,0,valid_no_escalation
+Missed Collection,10,valid_no_escalation,continue_monitoring,0,valid_no_escalation
+Missed Collection,11,valid_no_escalation,continue_monitoring,9,valid_no_escalation
+Missed Collection,12,valid_no_escalation,continue_monitoring,6,valid_no_escalation

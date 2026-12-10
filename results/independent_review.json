@@ -1,0 +1,92 @@
+{
+  "analysis_version": "p01-monthly-2023-24-v1",
+  "category_decisions": {
+    "Illegal Dumping": {
+      "alternate_policy": {
+        "2_pp_50_known": {
+          "eligible_months": 12,
+          "state": "valid_no_escalation",
+          "supported_months": []
+        },
+        "5_pp_1000_known": {
+          "eligible_months": 0,
+          "state": "insufficient_eligible_observations",
+          "supported_months": []
+        }
+      },
+      "baseline_state": "valid_no_escalation"
+    },
+    "Missed Collection": {
+      "alternate_policy": {
+        "2_pp_50_known": {
+          "eligible_months": 12,
+          "state": "priority_admin_process_review",
+          "supported_months": [
+            1,
+            2,
+            11
+          ]
+        },
+        "5_pp_1000_known": {
+          "eligible_months": 0,
+          "state": "insufficient_eligible_observations",
+          "supported_months": []
+        }
+      },
+      "baseline_state": "valid_no_escalation"
+    }
+  },
+  "independence": "Separate raw-row calculation and independent policy arithmetic. The publisher and source rows are shared.",
+  "independent_month_pair_checks": 72,
+  "leave_one_month_out": [
+    {
+      "complaint_type": "Illegal Dumping",
+      "maximum_delta_pp": "0.459925",
+      "minimum_delta_pp": "-0.547561",
+      "omissions_with_decline": 7,
+      "tested_omissions": 12,
+      "window_days": 7
+    },
+    {
+      "complaint_type": "Illegal Dumping",
+      "maximum_delta_pp": "0.993612",
+      "minimum_delta_pp": "0.402709",
+      "omissions_with_decline": 0,
+      "tested_omissions": 12,
+      "window_days": 14
+    },
+    {
+      "complaint_type": "Illegal Dumping",
+      "maximum_delta_pp": "1.283264",
+      "minimum_delta_pp": "0.731278",
+      "omissions_with_decline": 0,
+      "tested_omissions": 12,
+      "window_days": 30
+    },
+    {
+      "complaint_type": "Missed Collection",
+      "maximum_delta_pp": "-2.909933",
+      "minimum_delta_pp": "-3.775239",
+      "omissions_with_decline": 12,
+      "tested_omissions": 12,
+      "window_days": 7
+    },
+    {
+      "complaint_type": "Missed Collection",
+      "maximum_delta_pp": "-0.472562",
+      "minimum_delta_pp": "-0.737455",
+      "omissions_with_decline": 12,
+      "tested_omissions": 12,
+      "window_days": 14
+    },
+    {
+      "complaint_type": "Missed Collection",
+      "maximum_delta_pp": "0.000000",
+      "minimum_delta_pp": "0.000000",
+      "omissions_with_decline": 0,
+      "tested_omissions": 12,
+      "window_days": 30
+    }
+  ],
+  "state": "PASS"
+}

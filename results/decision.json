@@ -1,0 +1,80 @@
+{
+  "action": "continue_monitoring",
+  "analysis_version": "p01-monthly-2023-24-v1",
+  "categories": {
+    "Illegal Dumping": {
+      "action": "continue_monitoring",
+      "distinct_supported_quarters": [],
+      "flagged_months": [],
+      "month_state_counts": {
+        "valid_no_escalation": 12
+      },
+      "month_states": {
+        "1": "valid_no_escalation",
+        "10": "valid_no_escalation",
+        "11": "valid_no_escalation",
+        "12": "valid_no_escalation",
+        "2": "valid_no_escalation",
+        "3": "valid_no_escalation",
+        "4": "valid_no_escalation",
+        "5": "valid_no_escalation",
+        "6": "valid_no_escalation",
+        "7": "valid_no_escalation",
+        "8": "valid_no_escalation",
+        "9": "valid_no_escalation"
+      },
+      "net_additional_known_late_in_supported_months": 0,
+      "positive_late_change_months": 0,
+      "state": "valid_no_escalation"
+    },
+    "Missed Collection": {
+      "action": "continue_monitoring",
+      "distinct_supported_quarters": [],
+      "flagged_months": [],
+      "month_state_counts": {
+        "valid_no_escalation": 12
+      },
+      "month_states": {
+        "1": "valid_no_escalation",
+        "10": "valid_no_escalation",
+        "11": "valid_no_escalation",
+        "12": "valid_no_escalation",
+        "2": "valid_no_escalation",
+        "3": "valid_no_escalation",
+        "4": "valid_no_escalation",
+        "5": "valid_no_escalation",
+        "6": "valid_no_escalation",
+        "7": "valid_no_escalation",
+        "8": "valid_no_escalation",
+        "9": "valid_no_escalation"
+      },
+      "net_additional_known_late_in_supported_months": 0,
+      "positive_late_change_months": 0,
+      "state": "valid_no_escalation"
+    }
+  },
+  "cohort_scope_sha256": "dd693b81f4d6175ce057b9d8669b383e4b7be3db89b658bbf11af2a36e4e6d29",
+  "comparison_years": [
+    2023,
+    2024
+  ],
+  "paired_months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "policy_sha256": "3b7da79996f79ed376e3ae6b40a1a21156be090566471098157b177127f3ca34",
+  "primary_days": 14,
+  "source_manifest_sha256": "c3b1cde9831ab8153a08301de4844cc45c042d71edf2de87048e0657ee313c6b",
+  "source_records": 14293,
+  "state": "valid_no_escalation"
+}

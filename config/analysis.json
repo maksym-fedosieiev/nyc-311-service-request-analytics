@@ -1,0 +1,32 @@
+{
+  "analysis_version": "p01-monthly-2023-24-v1",
+  "dataset_id": "erm2-nwe9",
+  "agency": "DSNY",
+  "borough": "STATEN ISLAND",
+  "categories": ["Illegal Dumping", "Missed Collection"],
+  "start": "2023-01-01",
+  "end_exclusive": "2025-01-01",
+  "timezone": "America/New_York",
+  "followup_days": [7, 14, 30],
+  "distribution_days": 90,
+  "policy": {
+    "primary_days": 14,
+    "decline_pp": 5,
+    "minimum_known": 50,
+    "maximum_unknown_pct": 10,
+    "maximum_unknown_gap_pp": 5,
+    "recurrent_months": 3,
+    "recurrent_quarters": 2,
+    "minimum_late_increases_for_priority": 2,
+    "minimum_net_additional_late_for_priority": 5,
+    "alternative_decline_pp": [2, 3, 5, 8],
+    "alternative_minimum_known": [30, 50, 75, 1000],
+    "alternative_recurrent_months": [2, 3, 4]
+  },
+  "clock_check": {
+    "horizon_days": 30,
+    "minimum_observed_closures": 50,
+    "excess_vs_baseline_p90_pp": 5,
+    "excess_vs_matched_month_pp": 5
+  }
+}

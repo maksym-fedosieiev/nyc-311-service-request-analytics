@@ -1,0 +1,141 @@
+{
+  "assets": [
+    {
+      "bytes": 25590,
+      "content_type": "application/json",
+      "etag": null,
+      "file": "metadata-before.json",
+      "http_date": "Thu, 10 Dec 2026 09:07:43 GMT",
+      "last_modified": null,
+      "offset": null,
+      "received_utc": "2026-12-10T09:07:43.188641+00:00",
+      "role": "metadata_before",
+      "sha256": "3835ca59715c90bd5fefb29e0105459e973f68d7342cf0a57e4391f09f03d4b1",
+      "url": "https://data.cityofnewyork.us/api/views/erm2-nwe9"
+    },
+    {
+      "bytes": 4609,
+      "content_type": "application/json",
+      "etag": "W/\"Zm94dHJvdC4xNTY1NV8xODNfMTk1MDMwLUFZWFFwOV9Tc0xoanJuRkI3R19CMzlfb09V---gzipQ3OVZsaD5CFDI_TM7dzuuWL0sC0--gzip--gzip\"",
+      "file": "counts-before.json",
+      "http_date": "Thu, 10 Dec 2026 09:07:53 GMT",
+      "last_modified": "Thu, 10 Dec 2026 02:32:49 GMT",
+      "offset": null,
+      "received_utc": "2026-12-10T09:07:53.148803+00:00",
+      "role": "counts_before",
+      "sha256": "9c29b043117aecd01b3ff79a6038196b3d0af4870ea3635b616f62497d217c5b",
+      "url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=date_trunc_ym%28created_date%29+AS+intake_month%2C+complaint_type%2C+count%28%2A%29+AS+records&%24where=agency%3D%27DSNY%27+AND+borough%3D%27STATEN+ISLAND%27+AND+complaint_type+IN+%28%27Illegal+Dumping%27%2C%27Missed+Collection%27%29+AND+created_date+%3E%3D+%272023-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272025-01-01T00%3A00%3A00%27&%24group=date_trunc_ym%28created_date%29%2C+complaint_type&%24order=intake_month%2C+complaint_type&%24limit=250"
+    },
+    {
+      "bytes": 572647,
+      "content_type": "text/csv",
+      "etag": "W/\"Zm94dHJvdC4xNTY1NV8xODNfMTk1MDMwbk01VmUzSEoxbGNOOWNBRTJZNXhKUW5DUDZr---gzipIjJ3BJM7xNA_NlwqbIvLkExQyQo--gzip--gzip\"",
+      "file": "requests-00000000.csv",
+      "http_date": "Thu, 10 Dec 2026 09:07:57 GMT",
+      "last_modified": "Thu, 10 Dec 2026 02:32:49 GMT",
+      "offset": 0,
+      "received_utc": "2026-12-10T09:07:58.598262+00:00",
+      "role": "projection",
+      "sha256": "0de2ffe06cd6540f9ef7a36e3d7d4b28f13ffb5a79c1969a9df2a9c2fff8038a",
+      "url": "https://data.cityofnewyork.us/resource/erm2-nwe9.csv?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Ccomplaint_type%2Cborough%2Cstatus&%24where=agency%3D%27DSNY%27+AND+borough%3D%27STATEN+ISLAND%27+AND+complaint_type+IN+%28%27Illegal+Dumping%27%2C%27Missed+Collection%27%29+AND+created_date+%3E%3D+%272023-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272025-01-01T00%3A00%3A00%27&%24order=created_date+ASC%2C+unique_key+ASC&%24limit=5000&%24offset=0"
+    },
+    {
+      "bytes": 571754,
+      "content_type": "text/csv",
+      "etag": "W/\"Zm94dHJvdC4xNTY1NV8xODNfMTk1MDMweWU5UkZTSG9xOWN5WHpHVm5oZXVYNFBubGpB---gzipLdpNyCfG8-EvXjP04d14fJqB0ws--gzip--gzip\"",
+      "file": "requests-00005000.csv",
+      "http_date": "Thu, 10 Dec 2026 09:08:13 GMT",
+      "last_modified": "Thu, 10 Dec 2026 02:32:49 GMT",
+      "offset": 5000,
+      "received_utc": "2026-12-10T09:08:14.135980+00:00",
+      "role": "projection",
+      "sha256": "5ce33beab58f44ffca875d4ac9a2081205fdb4e7e325ab93299f97be6f637fde",
+      "url": "https://data.cityofnewyork.us/resource/erm2-nwe9.csv?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Ccomplaint_type%2Cborough%2Cstatus&%24where=agency%3D%27DSNY%27+AND+borough%3D%27STATEN+ISLAND%27+AND+complaint_type+IN+%28%27Illegal+Dumping%27%2C%27Missed+Collection%27%29+AND+created_date+%3E%3D+%272023-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272025-01-01T00%3A00%3A00%27&%24order=created_date+ASC%2C+unique_key+ASC&%24limit=5000&%24offset=5000"
+    },
+    {
+      "bytes": 490876,
+      "content_type": "text/csv",
+      "etag": "W/\"Zm94dHJvdC4xNTY1NV8xODNfMTk1MDMwOU9QYUh5OXpfNzF6VXJObkJJQm5GS1NhQXpF---gzipzNyxz5kREpfnj_5M7fVetraum9A--gzip--gzip\"",
+      "file": "requests-00010000.csv",
+      "http_date": "Thu, 10 Dec 2026 09:08:17 GMT",
+      "last_modified": "Thu, 10 Dec 2026 02:32:49 GMT",
+      "offset": 10000,
+      "received_utc": "2026-12-10T09:08:18.236321+00:00",
+      "role": "projection",
+      "sha256": "32b17118d1384493400e9bbd4cf9aae334cad6def977ce3b015a5569308458a3",
+      "url": "https://data.cityofnewyork.us/resource/erm2-nwe9.csv?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Ccomplaint_type%2Cborough%2Cstatus&%24where=agency%3D%27DSNY%27+AND+borough%3D%27STATEN+ISLAND%27+AND+complaint_type+IN+%28%27Illegal+Dumping%27%2C%27Missed+Collection%27%29+AND+created_date+%3E%3D+%272023-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272025-01-01T00%3A00%3A00%27&%24order=created_date+ASC%2C+unique_key+ASC&%24limit=4293&%24offset=10000"
+    },
+    {
+      "bytes": 4609,
+      "content_type": "application/json",
+      "etag": "W/\"Zm94dHJvdC4xNTY1NV8xODNfMTk1MDMwLUFZWFFwOV9Tc0xoanJuRkI3R19CMzlfb09V---gzipQ3OVZsaD5CFDI_TM7dzuuWL0sC0--gzip--gzip\"",
+      "file": "counts-after.json",
+      "http_date": "Thu, 10 Dec 2026 09:08:23 GMT",
+      "last_modified": "Thu, 10 Dec 2026 02:32:49 GMT",
+      "offset": null,
+      "received_utc": "2026-12-10T09:08:23.375324+00:00",
+      "role": "counts_after",
+      "sha256": "9c29b043117aecd01b3ff79a6038196b3d0af4870ea3635b616f62497d217c5b",
+      "url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=date_trunc_ym%28created_date%29+AS+intake_month%2C+complaint_type%2C+count%28%2A%29+AS+records&%24where=agency%3D%27DSNY%27+AND+borough%3D%27STATEN+ISLAND%27+AND+complaint_type+IN+%28%27Illegal+Dumping%27%2C%27Missed+Collection%27%29+AND+created_date+%3E%3D+%272023-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272025-01-01T00%3A00%3A00%27&%24group=date_trunc_ym%28created_date%29%2C+complaint_type&%24order=intake_month%2C+complaint_type&%24limit=250"
+    },
+    {
+      "bytes": 25590,
+      "content_type": "application/json",
+      "etag": null,
+      "file": "metadata-after.json",
+      "http_date": "Thu, 10 Dec 2026 09:08:24 GMT",
+      "last_modified": null,
+      "offset": null,
+      "received_utc": "2026-12-10T09:08:24.476072+00:00",
+      "role": "metadata_after",
+      "sha256": "3835ca59715c90bd5fefb29e0105459e973f68d7342cf0a57e4391f09f03d4b1",
+      "url": "https://data.cityofnewyork.us/api/views/erm2-nwe9"
+    }
+  ],
+  "completed_utc": "2026-12-10T09:08:24.476072+00:00",
+  "dataset": "erm2-nwe9",
+  "metadata_verified_before_and_after": {
+    "rows_updated_at_epoch": 1796869956,
+    "schema": {
+      "agency": "text",
+      "borough": "text",
+      "closed_date": "calendar_date",
+      "complaint_type": "text",
+      "created_date": "calendar_date",
+      "status": "text",
+      "unique_key": "text"
+    },
+    "view_last_modified_epoch": 1767021900
+  },
+  "order": "created_date ASC, unique_key ASC",
+  "page_size": 5000,
+  "projection": [
+    "unique_key",
+    "created_date",
+    "closed_date",
+    "agency",
+    "complaint_type",
+    "borough",
+    "status"
+  ],
+  "publisher": "City of New York, NYC 311 Open Data",
+  "publisher_count_groups": 48,
+  "publisher_last_modified": [
+    "Thu, 10 Dec 2026 02:32:49 GMT"
+  ],
+  "records": 14293,
+  "revision_limit": "Count and revision checks are same publisher evidence and not a transactional snapshot guarantee.",
+  "scope": {
+    "agency": "DSNY",
+    "borough": "STATEN ISLAND",
+    "categories": [
+      "Illegal Dumping",
+      "Missed Collection"
+    ],
+    "dataset_id": "erm2-nwe9",
+    "end_exclusive": "2025-01-01",
+    "start": "2023-01-01"
+  },
+  "terms": "https://cityofnewyork.github.io/opendatatsm/publicpolicies.html",
+  "version": "p01-monthly-2023-24-v1"
+}
