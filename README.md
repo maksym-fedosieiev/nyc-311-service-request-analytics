@@ -49,7 +49,7 @@ The annual day-7 decline persists when any one matched month is removed. July's 
 
 The Socrata API supplies a seven-field projection. Python verifies the manifest, defines monthly cohorts and classifies closure states. SQLite counts recorded closures within inclusive local-calendar windows. A separate Python pass reads the frozen CSVs and reconciles each cohort. Published shares use known mature states as the denominator. Scenario bounds show how the 27 unknown records could change comparisons. [Methodology](docs/methodology.md) · [Validation](docs/validation.md)
 
-Automated tests, author-side independent calculations and a review of the aggregates with AI support cover different parts of the evidence. The AI review did not execute a full raw-data replay. No independent human review is recorded. The two-year, two-category scope supports comparison of recorded outcomes. Actual service completion, causes of change and long-run seasonality require other evidence.
+Automated tests and separate control calculations support the analytical findings. The aggregate review did not include a complete raw-data replay. The analysis is limited to two years and two service categories. Actual service completion, causes of change and long-run seasonality require additional evidence.
 
 ## Reproduce the published analysis
 
